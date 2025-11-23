@@ -1,0 +1,39 @@
+#app {
+  max-width: 1024px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.party-list {
+  min-width: 400px;
+  max-width: 45%;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  padding: 0;
+}
+
+li {
+  border: 1px solid gray;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.selected {
+  font-weight: 700;
+  font-style: italic;
+}
